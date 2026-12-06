@@ -4,18 +4,20 @@
 
 **Free, ad-free web apps, games and tools: one family of sites, six languages.**
 
-[![Hub](https://img.shields.io/badge/unseensenpai.com-hub-0f172a?style=for-the-badge)](https://unseensenpai.com/en/)
-[![NeuroBench](https://img.shields.io/badge/NeuroBench-play-0ea5e9?style=for-the-badge)](https://bench.unseensenpai.com/en/)
-[![Tools](https://img.shields.io/badge/Tools-open-8b5cf6?style=for-the-badge)](https://tools.unseensenpai.com/en/)
-[![Sudoku](https://img.shields.io/badge/Sudoku-solve-f59e0b?style=for-the-badge)](https://sudoku.unseensenpai.com/en/)
-[![Finans](https://img.shields.io/badge/Finans-TR-06b6d4?style=for-the-badge)](https://finans.unseensenpai.com/)
-[![KPSS](https://img.shields.io/badge/KPSS-study-f43f5e?style=for-the-badge)](https://kpss.unseensenpai.com/en/)
-[![İlan](https://img.shields.io/badge/%C4%B0lan-TR-f97316?style=for-the-badge)](https://ilan.unseensenpai.com/)
-[![Status](https://img.shields.io/badge/Status-live-10b981?style=for-the-badge)](https://status.unseensenpai.com/en/)
+[![Hub](https://img.shields.io/badge/unseensenpai.com-hub-141414?style=for-the-badge)](https://unseensenpai.com/en/)
+[![NeuroBench](https://img.shields.io/badge/NeuroBench-play-4B3FC4?style=for-the-badge)](https://bench.unseensenpai.com/en/)
+[![Tools](https://img.shields.io/badge/Tools-open-0F6E8C?style=for-the-badge)](https://tools.unseensenpai.com/en/)
+[![Sudoku](https://img.shields.io/badge/Sudoku-solve-8A5A12?style=for-the-badge)](https://sudoku.unseensenpai.com/en/)
+[![Finans](https://img.shields.io/badge/Finans-TR-1F6F4A?style=for-the-badge)](https://finans.unseensenpai.com/)
+[![KPSS](https://img.shields.io/badge/KPSS-study-1E4FB8?style=for-the-badge)](https://kpss.unseensenpai.com/en/)
+[![İlan](https://img.shields.io/badge/%C4%B0lan-TR-B4441B?style=for-the-badge)](https://ilan.unseensenpai.com/)
+[![Status](https://img.shields.io/badge/Status-live-55534E?style=for-the-badge)](https://status.unseensenpai.com/en/)
 
 **English** · [Türkçe](README.tr.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-<img src="screenshots/en/hub.png" alt="The Unseen hub at unseensenpai.com" width="820" />
+<img src="screenshots/en/hub-desktop.png" alt="The Unseen hub at unseensenpai.com (desktop)" width="820" />
+<br />
+<img src="screenshots/en/hub-tablet.png" alt="The Unseen hub at unseensenpai.com (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/en/hub-mobile.png" alt="The Unseen hub at unseensenpai.com (mobile)" height="420" />
 
 </div>
 
@@ -27,7 +29,7 @@
 
 - **Free**: no paywalls, no premium tiers.
 - **Ad-free**: no banners, no pop-ups, no trackers.
-- **Privacy-friendly**: tools run in your browser; your files stay on your device.
+- **Privacy-friendly**: the tools work in your browser, so your files stay on your device (the video downloader is the one exception).
 - **Multi-language**: shared language preference across up to six languages (`TR`, `EN`, `ES`, `PT-BR`, `DE`, `RU`).
 - **Unified SSO & App Switcher**: one optional Unseen Account (`id.unseensenpai.com`) and a theme-adaptive app switcher across every site.
 
@@ -49,7 +51,9 @@
 
 ### 🧠 Unseen NeuroBench · [bench.unseensenpai.com](https://bench.unseensenpai.com/en/)
 
-<img src="screenshots/en/neurobench.png" alt="Unseen NeuroBench home page" width="820" />
+<img src="screenshots/en/neurobench-desktop.png" alt="Unseen NeuroBench home page (desktop)" width="820" />
+<br />
+<img src="screenshots/en/neurobench-tablet.png" alt="Unseen NeuroBench home page (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/en/neurobench-mobile.png" alt="Unseen NeuroBench home page (mobile)" height="420" />
 
 **58 cognitive and reflex tests** across five categories: Reflex & Rhythm, Memory & Audio, Focus & Perception, Words & Typing, and Logic & Puzzles.
 
@@ -60,9 +64,11 @@
 
 ### 🛠️ Unseen Tools · [tools.unseensenpai.com](https://tools.unseensenpai.com/en/)
 
-<img src="screenshots/en/tools.png" alt="Unseen Tools home page" width="820" />
+<img src="screenshots/en/tools-desktop.png" alt="Unseen Tools home page (desktop)" width="820" />
+<br />
+<img src="screenshots/en/tools-tablet.png" alt="Unseen Tools home page (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/en/tools-mobile.png" alt="Unseen Tools home page (mobile)" height="420" />
 
-**18 ad-free utilities that run 100% in your browser**. No signup, no watermarks, no daily limits.
+**18 ad-free utilities; everything except the video downloader runs in your browser**. No signup, no watermarks, no daily limits.
 
 - 🖼️ Image compressor & converter (JPG, PNG, WebP, AVIF, batch ZIP), background remover
 - 📄 PDF merge, split, sign & watermark
@@ -73,17 +79,21 @@
 
 ### 🔢 Unseen Sudoku · [sudoku.unseensenpai.com](https://sudoku.unseensenpai.com/en/)
 
-<img src="screenshots/en/sudoku.png" alt="Unseen Sudoku" width="820" />
+<img src="screenshots/en/sudoku-desktop.png" alt="Unseen Sudoku (desktop)" width="820" />
+<br />
+<img src="screenshots/en/sudoku-tablet.png" alt="Unseen Sudoku (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/en/sudoku-mobile.png" alt="Unseen Sudoku (mobile)" height="420" />
 
 **Infinite, uniquely solvable, ad-free Sudoku.**
 
 - Classic 9×9, X-Sudoku, Killer, 5-grid Samurai, and Mini 6×6
 - Five difficulties (Easy → Impossible), daily puzzle, duels, leaderboard, and stats
-- Shareable puzzle codes, smart hints, auto notes, Paper / Sepia / Slate / AMOLED themes
+- Shareable puzzle codes, smart hints, auto notes, Light / Dark / System plus Paper / Sepia / Slate / AMOLED themes
 
 ### 📈 Unseen Finans · [finans.unseensenpai.com](https://finans.unseensenpai.com/) *(Turkish)*
 
-<img src="screenshots/tr/finans.png" alt="Unseen Finans" width="820" />
+<img src="screenshots/tr/finans-desktop.png" alt="Unseen Finans (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/finans-tablet.png" alt="Unseen Finans (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/finans-mobile.png" alt="Unseen Finans (mobile)" height="420" />
 
 **Local-first personal finance, Turkish payroll calculators, and portfolio tracker.**
 
@@ -94,7 +104,9 @@
 
 ### 📚 KPSS Rehber · [kpss.unseensenpai.com](https://kpss.unseensenpai.com/en/)
 
-<img src="screenshots/en/kpss.png" alt="KPSS Rehber" width="820" />
+<img src="screenshots/en/kpss-desktop.png" alt="KPSS Rehber (desktop)" width="820" />
+<br />
+<img src="screenshots/en/kpss-tablet.png" alt="KPSS Rehber (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/en/kpss-mobile.png" alt="KPSS Rehber (mobile)" height="420" />
 
 A fast study guide for **KPSS** (Turkish civil service exam).
 
@@ -103,7 +115,9 @@ A fast study guide for **KPSS** (Turkish civil service exam).
 
 ### 📡 Unseen İlan · [ilan.unseensenpai.com](https://ilan.unseensenpai.com/) *(Turkish)*
 
-<img src="screenshots/tr/ilan.png" alt="Unseen İlan" width="820" />
+<img src="screenshots/tr/ilan-desktop.png" alt="Unseen İlan (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/ilan-tablet.png" alt="Unseen İlan (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/ilan-mobile.png" alt="Unseen İlan (mobile)" height="420" />
 
 **Public-sector & KPSS job radar + personal application tracker.**
 
@@ -112,7 +126,9 @@ A fast study guide for **KPSS** (Turkish civil service exam).
 
 ### 📶 Unseen Status · [status.unseensenpai.com](https://status.unseensenpai.com/en/)
 
-<img src="screenshots/en/status.png" alt="Unseen Status" width="820" />
+<img src="screenshots/en/status-desktop.png" alt="Unseen Status (desktop)" width="820" />
+<br />
+<img src="screenshots/en/status-tablet.png" alt="Unseen Status (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/en/status-mobile.png" alt="Unseen Status (mobile)" height="420" />
 
 Live availability, latency, uptime history, and SSL expiry for all Unseen services.
 

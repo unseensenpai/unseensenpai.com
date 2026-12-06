@@ -4,18 +4,20 @@
 
 **Ücretsiz, reklamsız web uygulamaları, oyunlar ve araçlar: altı dilde tek bir site ailesi.**
 
-[![Hub](https://img.shields.io/badge/unseensenpai.com-merkez-0f172a?style=for-the-badge)](https://unseensenpai.com/)
-[![NeuroBench](https://img.shields.io/badge/NeuroBench-oyna-0ea5e9?style=for-the-badge)](https://bench.unseensenpai.com/)
-[![Tools](https://img.shields.io/badge/Tools-a%C3%A7-8b5cf6?style=for-the-badge)](https://tools.unseensenpai.com/)
-[![Sudoku](https://img.shields.io/badge/Sudoku-%C3%A7%C3%B6z-f59e0b?style=for-the-badge)](https://sudoku.unseensenpai.com/)
-[![Finans](https://img.shields.io/badge/Finans-a%C3%A7-06b6d4?style=for-the-badge)](https://finans.unseensenpai.com/)
-[![KPSS](https://img.shields.io/badge/KPSS-rehber-f43f5e?style=for-the-badge)](https://kpss.unseensenpai.com/)
-[![İlan](https://img.shields.io/badge/%C4%B0lan-radar-f97316?style=for-the-badge)](https://ilan.unseensenpai.com/)
-[![Status](https://img.shields.io/badge/Status-canl%C4%B1-10b981?style=for-the-badge)](https://status.unseensenpai.com/)
+[![Hub](https://img.shields.io/badge/unseensenpai.com-merkez-141414?style=for-the-badge)](https://unseensenpai.com/)
+[![NeuroBench](https://img.shields.io/badge/NeuroBench-oyna-4B3FC4?style=for-the-badge)](https://bench.unseensenpai.com/)
+[![Tools](https://img.shields.io/badge/Tools-a%C3%A7-0F6E8C?style=for-the-badge)](https://tools.unseensenpai.com/)
+[![Sudoku](https://img.shields.io/badge/Sudoku-%C3%A7%C3%B6z-8A5A12?style=for-the-badge)](https://sudoku.unseensenpai.com/)
+[![Finans](https://img.shields.io/badge/Finans-a%C3%A7-1F6F4A?style=for-the-badge)](https://finans.unseensenpai.com/)
+[![KPSS](https://img.shields.io/badge/KPSS-rehber-1E4FB8?style=for-the-badge)](https://kpss.unseensenpai.com/)
+[![İlan](https://img.shields.io/badge/%C4%B0lan-radar-B4441B?style=for-the-badge)](https://ilan.unseensenpai.com/)
+[![Status](https://img.shields.io/badge/Status-canl%C4%B1-55534E?style=for-the-badge)](https://status.unseensenpai.com/)
 
 [English](README.md) · **Türkçe** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-<img src="screenshots/tr/hub.png" alt="unseensenpai.com adresindeki Unseen ana sayfası" width="820" />
+<img src="screenshots/tr/hub-desktop.png" alt="unseensenpai.com adresindeki Unseen ana sayfası (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/hub-tablet.png" alt="unseensenpai.com adresindeki Unseen ana sayfası (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/hub-mobile.png" alt="unseensenpai.com adresindeki Unseen ana sayfası (mobile)" height="420" />
 
 </div>
 
@@ -27,7 +29,7 @@
 
 - **Ücretsiz**: ödeme duvarı yok, premium katman yok.
 - **Reklamsız**: banner yok, pop-up yok, takipçi yok.
-- **Gizliliğe saygılı**: araçlar tarayıcında çalışır; dosyaların cihazında kalır.
+- **Gizliliğe saygılı**: araçlar tarayıcında çalışır, dosyaların cihazında kalır (tek istisna video indirici).
 - **Çok dilli**: altı dile kadar (`TR`, `EN`, `ES`, `PT-BR`, `DE`, `RU`) ortak dil tercihi.
 - **Tek Hesap & Uygulama Seçici**: isteğe bağlı merkezi Unseen Hesabı (`id.unseensenpai.com`) ve tüm sitelerde temaya uyumlu uygulama seçici.
 
@@ -49,7 +51,9 @@
 
 ### 🧠 Unseen NeuroBench · [bench.unseensenpai.com](https://bench.unseensenpai.com/)
 
-<img src="screenshots/tr/neurobench.png" alt="Unseen NeuroBench ana sayfası" width="820" />
+<img src="screenshots/tr/neurobench-desktop.png" alt="Unseen NeuroBench ana sayfası (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/neurobench-tablet.png" alt="Unseen NeuroBench ana sayfası (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/neurobench-mobile.png" alt="Unseen NeuroBench ana sayfası (mobile)" height="420" />
 
 Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve Ses, Odak ve Algı, Kelime ve Yazma, Mantık ve Bulmaca.
 
@@ -60,9 +64,11 @@ Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve 
 
 ### 🛠️ Unseen Tools · [tools.unseensenpai.com](https://tools.unseensenpai.com/)
 
-<img src="screenshots/tr/tools.png" alt="Unseen Tools ana sayfası" width="820" />
+<img src="screenshots/tr/tools-desktop.png" alt="Unseen Tools ana sayfası (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/tools-tablet.png" alt="Unseen Tools ana sayfası (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/tools-mobile.png" alt="Unseen Tools ana sayfası (mobile)" height="420" />
 
-**%100 tarayıcında çalışan 18 reklamsız araç**. Kayıt yok, filigran yok, günlük limit yok.
+**18 reklamsız araç; video indirici dışında hepsi tarayıcında çalışır**. Kayıt yok, filigran yok, günlük limit yok.
 
 - 🖼️ Görsel sıkıştırıcı ve dönüştürücü (JPG, PNG, WebP, AVIF, toplu ZIP), arka plan silici
 - 📄 PDF birleştirme, bölme, imzalama ve filigran
@@ -73,17 +79,21 @@ Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve 
 
 ### 🔢 Unseen Sudoku · [sudoku.unseensenpai.com](https://sudoku.unseensenpai.com/)
 
-<img src="screenshots/tr/sudoku.png" alt="Unseen Sudoku" width="820" />
+<img src="screenshots/tr/sudoku-desktop.png" alt="Unseen Sudoku (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/sudoku-tablet.png" alt="Unseen Sudoku (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/sudoku-mobile.png" alt="Unseen Sudoku (mobile)" height="420" />
 
 **Sonsuz, tek çözümlü, reklamsız Sudoku.**
 
 - Klasik 9×9, X-Sudoku, Killer, 5 ızgaralı Samuray ve Mini 6×6
 - Kolaydan İmkânsıza beş zorluk seviyesi, günlük bulmaca, düellolar, liderlik tablosu ve istatistikler
-- Paylaşılabilir bulmaca kodları, akıllı ipuçları, otomatik notlar, Kâğıt / Sepya / Arduvaz / AMOLED temaları
+- Paylaşılabilir bulmaca kodları, akıllı ipuçları, otomatik notlar, Açık / Koyu / Sistem ile Kâğıt / Sepya / Arduvaz / AMOLED temaları
 
 ### 📈 Unseen Finans · [finans.unseensenpai.com](https://finans.unseensenpai.com/)
 
-<img src="screenshots/tr/finans.png" alt="Unseen Finans" width="820" />
+<img src="screenshots/tr/finans-desktop.png" alt="Unseen Finans (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/finans-tablet.png" alt="Unseen Finans (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/finans-mobile.png" alt="Unseen Finans (mobile)" height="420" />
 
 **Local-First kişisel servet, 2005–2026 resmî mevzuatlı maaş hesaplama ve portföy takibi.**
 
@@ -94,7 +104,9 @@ Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve 
 
 ### 📚 KPSS Rehber · [kpss.unseensenpai.com](https://kpss.unseensenpai.com/)
 
-<img src="screenshots/tr/kpss.png" alt="KPSS Rehber" width="820" />
+<img src="screenshots/tr/kpss-desktop.png" alt="KPSS Rehber (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/kpss-tablet.png" alt="KPSS Rehber (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/kpss-mobile.png" alt="KPSS Rehber (mobile)" height="420" />
 
 **KPSS** için hızlı ve sade çalışma rehberi.
 
@@ -103,7 +115,9 @@ Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve 
 
 ### 📡 Unseen İlan · [ilan.unseensenpai.com](https://ilan.unseensenpai.com/)
 
-<img src="screenshots/tr/ilan.png" alt="Unseen İlan" width="820" />
+<img src="screenshots/tr/ilan-desktop.png" alt="Unseen İlan (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/ilan-tablet.png" alt="Unseen İlan (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/ilan-mobile.png" alt="Unseen İlan (mobile)" height="420" />
 
 **Kamu & KPSS ilan radarı ve kişisel başvuru takip merkezi.**
 
@@ -112,7 +126,9 @@ Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve 
 
 ### 📶 Unseen Status · [status.unseensenpai.com](https://status.unseensenpai.com/)
 
-<img src="screenshots/tr/status.png" alt="Unseen Status" width="820" />
+<img src="screenshots/tr/status-desktop.png" alt="Unseen Status (desktop)" width="820" />
+<br />
+<img src="screenshots/tr/status-tablet.png" alt="Unseen Status (tablet)" height="420" />&nbsp;&nbsp;<img src="screenshots/tr/status-mobile.png" alt="Unseen Status (mobile)" height="420" />
 
 Tüm Unseen servislerinin canlı erişilebilirlik, gecikme süresi, çalışma süresi ve SSL durumu.
 
