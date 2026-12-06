@@ -4,11 +4,14 @@
 
 **Ücretsiz, reklamsız web uygulamaları, oyunlar ve araçlar: altı dilde tek bir site ailesi.**
 
-[![Website](https://img.shields.io/badge/unseensenpai.com-merkez-0ea5e9?style=for-the-badge)](https://unseensenpai.com/)
-[![NeuroBench](https://img.shields.io/badge/NeuroBench-oyna-6366f1?style=for-the-badge)](https://bench.unseensenpai.com/)
-[![Tools](https://img.shields.io/badge/Tools-a%C3%A7-14b8a6?style=for-the-badge)](https://tools.unseensenpai.com/)
-[![Sudoku](https://img.shields.io/badge/Sudoku-%C3%A7%C3%B6z-c2410c?style=for-the-badge)](https://sudoku.unseensenpai.com/)
-[![Status](https://img.shields.io/badge/Status-canl%C4%B1-22c55e?style=for-the-badge)](https://status.unseensenpai.com/)
+[![Hub](https://img.shields.io/badge/unseensenpai.com-merkez-0f172a?style=for-the-badge)](https://unseensenpai.com/)
+[![NeuroBench](https://img.shields.io/badge/NeuroBench-oyna-0ea5e9?style=for-the-badge)](https://bench.unseensenpai.com/)
+[![Tools](https://img.shields.io/badge/Tools-a%C3%A7-8b5cf6?style=for-the-badge)](https://tools.unseensenpai.com/)
+[![Sudoku](https://img.shields.io/badge/Sudoku-%C3%A7%C3%B6z-f59e0b?style=for-the-badge)](https://sudoku.unseensenpai.com/)
+[![Finans](https://img.shields.io/badge/Finans-a%C3%A7-06b6d4?style=for-the-badge)](https://finans.unseensenpai.com/)
+[![KPSS](https://img.shields.io/badge/KPSS-rehber-f43f5e?style=for-the-badge)](https://kpss.unseensenpai.com/)
+[![İlan](https://img.shields.io/badge/%C4%B0lan-radar-f97316?style=for-the-badge)](https://ilan.unseensenpai.com/)
+[![Status](https://img.shields.io/badge/Status-canl%C4%B1-10b981?style=for-the-badge)](https://status.unseensenpai.com/)
 
 [English](README.md) · **Türkçe** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
@@ -20,16 +23,25 @@
 
 ## Bu ne?
 
-**Unseen**, tek bir geliştirici tarafından yapılan ve işletilen küçük bir web uygulamaları ailesi:
-[Said Gülmez (@unseensenpai)](https://github.com/unseensenpai). Her site:
+**Unseen**, [Said Gülmez (@unseensenpai)](https://github.com/unseensenpai) tarafından geliştirilen ve işletilen bağımsız web uygulamaları ailesidir. Her site:
 
-- **Ücretsiz**: ödeme duvarı yok, premium paket yok.
-- **Reklamsız**: banner yok, pop-up yok.
+- **Ücretsiz**: ödeme duvarı yok, premium katman yok.
+- **Reklamsız**: banner yok, pop-up yok, takipçi yok.
 - **Gizliliğe saygılı**: araçlar tarayıcında çalışır; dosyaların cihazında kalır.
-- **Altı dilde**: Türkçe, İngilizce, İspanyolca, Portekizce (BR), Almanca ve Rusça. Türkçe ana adreste, diğerleri kendi URL'siyle açılır (`/en/`, `/es/`, `/pt/`, `/de/`, `/ru/`). Dili bir kez seç, diğer Unseen siteleri de hatırlasın.
-- **Tek hesap**: NeuroBench ve Sudoku aynı Unseen girişini kullanır; böylece profilin, düelloların ve başarımların ikisi arasında da seninle gelir. Özelliklerin çoğu için hesap bile gerekmez.
+- **Çok dilli**: altı dile kadar (`TR`, `EN`, `ES`, `PT-BR`, `DE`, `RU`) ortak dil tercihi.
+- **Tek Hesap & Uygulama Seçici**: isteğe bağlı merkezi Unseen Hesabı (`id.unseensenpai.com`) ve tüm sitelerde temaya uyumlu uygulama seçici.
 
-Bu depo projenin vitrini. Uygulamaların kendisi aşağıdaki bağlantılarda.
+### Dil Desteği Tablosu
+
+| Uygulama | Adres | Desteklenen Diller |
+|---|---|---|
+| **Unseen NeuroBench** | [bench.unseensenpai.com](https://bench.unseensenpai.com/) | TR · EN · ES · PT · DE · RU |
+| **Unseen Tools** | [tools.unseensenpai.com](https://tools.unseensenpai.com/) | TR · EN · ES · PT · DE · RU |
+| **Unseen Sudoku** | [sudoku.unseensenpai.com](https://sudoku.unseensenpai.com/) | TR · EN · ES · PT · DE · RU |
+| **Unseen Status** | [status.unseensenpai.com](https://status.unseensenpai.com/) | TR · EN · ES · PT · DE · RU |
+| **KPSS Rehber** | [kpss.unseensenpai.com](https://kpss.unseensenpai.com/) | TR · EN |
+| **Unseen Finans** | [finans.unseensenpai.com](https://finans.unseensenpai.com/) | TR |
+| **Unseen İlan** | [ilan.unseensenpai.com](https://ilan.unseensenpai.com/) | TR |
 
 ---
 
@@ -39,70 +51,81 @@ Bu depo projenin vitrini. Uygulamaların kendisi aşağıdaki bağlantılarda.
 
 <img src="screenshots/tr/neurobench.png" alt="Unseen NeuroBench ana sayfası" width="820" />
 
-Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve Ses,
-Odak ve Algı, Kelime ve Yazma, Mantık ve Bulmaca. Tepki süresi, nişan antrenörü,
-şempanze testi, N-back, Stroop, yazma, 24 Oyunu, Hanoi Kuleleri, kelime oyunları, ses oyunları ve daha fazlası.
+Beş kategoride **58 bilişsel ve refleks testi**: Refleks ve Ritim, Hafıza ve Ses, Odak ve Algı, Kelime ve Yazma, Mantık ve Bulmaca.
 
-- ⚔️ **Düellolar**: bir arkadaşına aynı testte canlı meydan oku.
-- 📅 **Günlük meydan okuma** ve kısa bir günlük antrenman planı.
-- 🏆 **Haftalık lig** ve genel liderlik tabloları.
-- 📡 **Bilişsel radar**: kategoriler arasındaki güçlü yönlerini gör.
-- Uygulama olarak kurulabilir (PWA), telefonda ve masaüstünde çalışır.
+- ⚔️ **Düellolar**: arkadaşlarına aynı testte canlı meydan oku.
+- 📅 **Günlük meydan okuma** ve kişiselleştirilmiş günlük antrenman planı.
+- 🏆 **Haftalık lig**, genel liderlik tabloları ve bilişsel radar.
+- Telefonda ve masaüstünde uygulama (PWA) olarak kurulabilir.
 
 ### 🛠️ Unseen Tools · [tools.unseensenpai.com](https://tools.unseensenpai.com/)
 
 <img src="screenshots/tr/tools.png" alt="Unseen Tools ana sayfası" width="820" />
 
-**%100 tarayıcında çalışan 17 reklamsız araç**. Kayıt yok, filigran yok, günlük limit yok
-ve dosyaların asla yüklenmez.
+**%100 tarayıcında çalışan 18 reklamsız araç**. Kayıt yok, filigran yok, günlük limit yok.
 
 - 🖼️ Görsel sıkıştırıcı ve dönüştürücü (JPG, PNG, WebP, AVIF, toplu ZIP), arka plan silici
-- 📄 PDF birleştirme, imzalama ve daha fazlası
-- 🔳 QR kod oluşturucu
-- 🎬 Video/GIF düzenleme, videoları Discord için küçültme, video ve ses indirici
-- 🎨 Instagram, LinkedIn ve X için karusel stüdyosu (10 düzen × 50 palet)
-- 🧑‍💻 JSON/CSV dönüştürme gibi geliştirici araçları
+- 📄 PDF birleştirme, bölme, imzalama ve filigran
+- 🔳 QR kod ve favicon üretici
+- 🎬 Video/GIF araçları, Discord için video sıkıştırma, ses kesici, teleprompter
+- 🎨 Sosyal medya karusel stüdyosu (Instagram, LinkedIn, X) ve kod ekran görüntüsü
+- 🧑‍💻 Geliştirici araçları: JSON/CSV dönüştürücü, metin/kod karşılaştırıcı, OpenGraph önizleyici
 
 ### 🔢 Unseen Sudoku · [sudoku.unseensenpai.com](https://sudoku.unseensenpai.com/)
 
-<img src="screenshots/tr/sudoku.png" alt="Klasik 9x9 bulmacayla Unseen Sudoku" width="820" />
+<img src="screenshots/tr/sudoku.png" alt="Unseen Sudoku" width="820" />
 
 **Sonsuz, tek çözümlü, reklamsız Sudoku.**
 
 - Klasik 9×9, X-Sudoku, Killer, 5 ızgaralı Samuray ve Mini 6×6
-- Kolaydan İmkânsıza beş zorluk seviyesi
-- Günlük bulmaca, düellolar, liderlik tablosu ve istatistikler
-- Paylaşılabilir bulmaca kodları, akıllı ipuçları, otomatik notlar
-- Kâğıt, Sepya, Arduvaz ve AMOLED temaları
+- Kolaydan İmkânsıza beş zorluk seviyesi, günlük bulmaca, düellolar, liderlik tablosu ve istatistikler
+- Paylaşılabilir bulmaca kodları, akıllı ipuçları, otomatik notlar, Kâğıt / Sepya / Arduvaz / AMOLED temaları
+
+### 📈 Unseen Finans · [finans.unseensenpai.com](https://finans.unseensenpai.com/)
+
+<img src="screenshots/tr/finans.png" alt="Unseen Finans" width="820" />
+
+**Local-First kişisel servet, 2005–2026 resmî mevzuatlı maaş hesaplama ve portföy takibi.**
+
+- Çok kaynaklı canlı döviz, altın, gümüş ve kripto kurları
+- 2005–2026 vergi dilimli Brüt ↔ Net maaş, Kıdem & İhbar tazminatı, TÜFE reel getiri ve adil zam analizi
+- 5.200+ meslek maaş rehberi ve SGK PDF içe aktarma
+- Tek tıkla tüm kişisel tutarları yıldızlayan **Yayımcı / Gizlilik Modu (`Alt+P`)**
 
 ### 📚 KPSS Rehber · [kpss.unseensenpai.com](https://kpss.unseensenpai.com/)
 
-<img src="screenshots/tr/kpss.png" alt="KPSS Rehber ana sayfası" width="820" />
+<img src="screenshots/tr/kpss.png" alt="KPSS Rehber" width="820" />
 
-**KPSS** için hızlı bir çalışma rehberi.
+**KPSS** için hızlı ve sade çalışma rehberi.
 
 - 7 resmî sınav, 236+ müfredat konusu, 43 resmî ÖSYM PDF'i
-- Konu özetleri, müfredat haritası ve hazır yapay zekâ çalışma istemleri
-- Anında tam metin arama, sınav bazında ilerleme takibi
+- Konu özetleri, müfredat haritası, hazır yapay zekâ çalışma istemleri, anında arama ve bulut senkronizasyonu
+
+### 📡 Unseen İlan · [ilan.unseensenpai.com](https://ilan.unseensenpai.com/)
+
+<img src="screenshots/tr/ilan.png" alt="Unseen İlan" width="820" />
+
+**Kamu & KPSS ilan radarı ve kişisel başvuru takip merkezi.**
+
+- Kariyer Kapısı, Resmî Gazete ve ÖSYM KPSS duyurularını tek ekranda filtreleme
+- Puan türü, şehir ve kurum bazlı arama; başvuru aşamaları, belge kontrol listeleri ve son tarih takibi
 
 ### 📶 Unseen Status · [status.unseensenpai.com](https://status.unseensenpai.com/)
 
-<img src="screenshots/tr/status.png" alt="Unseen Status sayfası" width="820" />
+<img src="screenshots/tr/status.png" alt="Unseen Status" width="820" />
 
-Tüm Unseen servislerinin canlı erişilebilirlik, yanıt süresi, çalışma süresi ve SSL durumu.
+Tüm Unseen servislerinin canlı erişilebilirlik, gecikme süresi, çalışma süresi ve SSL durumu.
 
 ---
 
-## Beğendiysen bir ⭐ bırak
+## Geri Bildirim & Hata Bildirimi
 
-Bu depoya verdiğin yıldız, daha fazla insanın Unseen sitelerini bulmasına yardımcı olur
-ve bana daha fazlasını yapmaya değer olduğunu söyler. Bir hata mı buldun ya da bir fikrin mi var?
-Bir [issue](../../issues) aç.
+Bir hata bulduysan veya önerin varsa [issue](../../issues) açabilirsin.
 
 ---
 
 <div align="center">
 
-[Said Gülmez](https://github.com/unseensenpai) tarafından yapıldı · [unseensenpai.com](https://unseensenpai.com/)
+[Said Gülmez](https://github.com/unseensenpai) tarafından geliştirildi · [unseensenpai.com](https://unseensenpai.com/)
 
 </div>
